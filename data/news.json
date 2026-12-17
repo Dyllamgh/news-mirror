@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T01:23:01Z",
+ "generated_at": "2026-12-17T08:06:25Z",
  "count": 68,
  "items": [
   {
    "source": "nyt-world",
    "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-   "published": "Wed, 16 Dec 2026 14:54:06 +0000",
+   "published": "Wed, 16 Dec 2026 14:54:07 +0000",
    "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -14,7 +14,7 @@
    "source": "nyt-world",
    "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-   "published": "Wed, 16 Dec 2026 14:04:56 +0000",
+   "published": "Thu, 17 Dec 2026 03:24:27 +0000",
    "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -54,7 +54,7 @@
    "source": "nyt-world",
    "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-   "published": "Wed, 16 Dec 2026 21:15:50 +0000",
+   "published": "Wed, 16 Dec 2026 21:15:51 +0000",
    "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -62,7 +62,7 @@
    "source": "nyt-world",
    "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
    "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-   "published": "Wed, 16 Dec 2026 23:18:03 +0000",
+   "published": "Wed, 16 Dec 2026 23:18:04 +0000",
    "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -84,6 +84,22 @@
   },
   {
    "source": "nyt-business",
+   "title": "Iran War Pushed Global Coal Use to a Record High",
+   "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "published": "Thu, 17 Dec 2026 06:00:06 +0000",
+   "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
+  },
+  {
+   "source": "nyt-business",
+   "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+   "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+   "published": "Thu, 17 Dec 2026 04:18:08 +0000",
+   "summary": "The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.",
+   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
+  },
+  {
+   "source": "nyt-business",
    "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
    "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
    "published": "Wed, 16 Dec 2026 23:30:06 +0000",
@@ -92,10 +108,10 @@
   },
   {
    "source": "nyt-business",
-   "title": "Restaurants and Diners in Limbo Tonight as Online Reservation System Goes Dark",
+   "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
    "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-   "published": "Thu, 17 Dec 2026 00:58:41 +0000",
-   "summary": "The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
+   "published": "Thu, 17 Dec 2026 04:18:39 +0000",
+   "summary": "The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
   {
@@ -118,7 +134,7 @@
    "source": "nyt-business",
    "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
    "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-   "published": "Wed, 16 Dec 2026 17:32:12 +0000",
+   "published": "Thu, 17 Dec 2026 01:16:25 +0000",
    "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -142,31 +158,15 @@
    "source": "nyt-business",
    "title": "China Fends Off Another Push to Curb Its Cheap Exports",
    "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-   "published": "Wed, 16 Dec 2026 21:13:51 +0000",
+   "published": "Wed, 16 Dec 2026 21:13:52 +0000",
    "summary": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
-  },
-  {
-   "source": "nyt-business",
-   "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
-   "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
-   "published": "Wed, 16 Dec 2026 21:19:07 +0000",
-   "summary": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
-   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
-  },
-  {
-   "source": "nyt-business",
-   "title": "Another Jensen Huang Bombshell",
-   "url": "https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
-   "published": "Wed, 16 Dec 2026 13:28:55 +0000",
-   "summary": "Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his allies.",
-   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
   {
    "source": "nyt-technology",
    "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
    "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-   "published": "Wed, 16 Dec 2026 16:54:35 +0000",
+   "published": "Thu, 17 Dec 2026 02:54:58 +0000",
    "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -200,13 +200,13 @@
    "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
    "published": "Wed, 16 Dec 2026 22:37:16 +0000",
    "summary": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
-   "full_text": "Title: Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion - The New York Times\n\nURL Source: https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html\n\nPublished Time: Thu, 17 Dec 2026 01:04:06 GMT\n\nMarkdown Content:\nTexas, one of the early homes of the computer chip industry, is emerging as a major production hub for advanced semiconductors with big commitments by two Asian tech giants.\n\nTaiwan Semiconductor Manufacturing Company, which builds chips to order for companies like Nvidia and Apple, has chosen the state for its second major U.S. manufacturing presence, according to an announcement Tuesday from Texas’ governor, Greg Abbott.\n\nThe company, which already expects to spend $265 billion on a [site in Arizona](https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html), is planning to spend an additional $22.6 billion on a chip manufacturing campus in Brazos County, Texas, the governor’s office said.\n\nOn Wednesday, Samsung Electronics also said it was boosting its spending on chip manufacturing in Texas to $133 billion from $37 billion. The South Korean company, which has produced chips in Austin for more than 30 years, recently opened a factory in Taylor, Texas, and is planning at least three more on the site, the company said. Elon Musk is also planning a chip factory and research site in Texas.\n\nThe announcements are the latest milestones in a quest to shift more chip production to the United States, a top priority of both the Trump and Biden administrations. That effort has [gained more urgency](https://www.nytimes.com/2026/02/24/technology/taiwan-china-chips-silicon-valley-tsmc.html) because most artificial intelligence chips are produced by TSMC on its home island, which China claims as its own territory.\n\nThough neither TSMC nor Samsung is committing to bringing its most cutting-edge chips to the United States at first, the new factories represent notable progress toward the goals of the White House.\n\n“With this investment, we are opening a new chapter to facilitate our U.S. customers to bring advanced technologies to market,” Young Hyun Jun, vice chairman and chief executive of Samsung’s device solutions division, said in prepared remarks.\n\nA.I. has been driving enormous investments in both chips and giant data centers to run chatbots and other new services. At the same time, big companies like Apple have been pushing their suppliers to produce more key components in the United States. And Apple on Wednesday announced an $8.5 billion deal with Micron Technology that will include purchases of memory chips made in a factory in Virginia.\n\nTexas, starting with the company Texas Instruments, has a long history with the chip industry. One of Texas Instruments’ key engineers, Jack Kilby, is credited as a co-inventor of the first integrated circuit in 1958, combining functions that once required different devices on a single piece of silicon, or chip.\n\nThe company, where the TSMC founder Morris Chang worked for 25 years, no longer manufactures advanced digital chips of the sort produced by the Taiwanese company. Its specialty is analog semiconductors that are used for jobs like amplifying and managing electrical power in cars, industrial equipment and other applications.\n\nTexas Instruments has also been expanding rapidly, though, pledging in 2025 to spend $60 billion on new or expanded factories in Texas and Utah.\n\nTSMC’s rapid expansion in Arizona has raised questions about whether that state can provide enough resources to expand, particularly water, noted Dan Hutcheson, an analyst at TechInsights, a research firm.\n\nUnlike data center projects, the chip manufacturing facilities have not generated large public protests, suggesting the public is more supportive of chip plants that are expected to bring with them a wide range of well-paying jobs.\n\nMr. Abbott said the new TSMC project would employ 2,099 people in its first phase. Samsung did not quantify how many employees it expected for its expanded Texas investment, but it said it already employed 4,900 people in Texas directly and supported more than 14,000 construction jobs.\n\n“The smart move about moving to Texas is if there is a pullback in data centers, these people can move to fabs,” Mr. Hutcheson said."
+   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
   {
    "source": "nyt-technology",
    "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
    "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
-   "published": "Wed, 16 Dec 2026 20:57:22 +0000",
+   "published": "Wed, 16 Dec 2026 20:57:23 +0000",
    "summary": "Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -236,10 +236,10 @@
   },
   {
    "source": "reuters-world",
-   "title": "Departing UN chief Guterres blames big powers for war-ridden world",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczNIOS0xaEJNVWJDS1dYemdxV0FlQjU1clM0NU9hcjVFNXdCelpmdm5iRVUtTkgxOXVvWkFXVmY0VWtsaXlfYWZZNDNpTGNjVXVNR05vVEdkX3R1N3g5R0gxdnl1X1JnU0JaS1hpWnQ4bFAzMzkybFRURTE3YWZ4X3c5SGNsNmdwc2FpNjd1SmtacGFfd2h4a3B2WEpjRDVLbjJFcWVFSjFGbkJCYkY0NA?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 23:02:25 GMT",
-   "summary": "Departing UN chief Guterres blames big powers for war-ridden world &nbsp;&nbsp; Reuters",
+   "title": "Bessent says dollar will still be world's reserve currency in 25 years",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE03NHJJdHVUNGsyR0stRWlhazc5QjF5TFBwVGxmaTRfQ1p3N2xzSUhnLWhmQ25jd29mZmVNLVFUb2oyYjRkN0Joa21vMnptZUlkd0RMQ3F6UkhIZ0ZfZDRDTU5fdUFXSk1NRmMxYjlwU2MwRW5mVWQ4aVV0aEV1X25jM3REcjVFbmRLNld1S2plb0dSQlRZMHhKczBRel9iTXdsZnRlajM0RnVlSFlKZkgwRHA?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 20:40:42 GMT",
+   "summary": "Bessent says dollar will still be world's reserve currency in 25 years &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -252,17 +252,25 @@
   },
   {
    "source": "reuters-world",
-   "title": "World stocks wobble as Santa rally hopes fade, dollar shines",
+   "title": "Departing UN chief Guterres blames big powers for war-ridden world",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczNIOS0xaEJNVWJDS1dYemdxV0FlQjU1clM0NU9hcjVFNXdCelpmdm5iRVUtTkgxOXVvWkFXVmY0VWtsaXlfYWZZNDNpTGNjVXVNR05vVEdkX3R1N3g5R0gxdnl1X1JnU0JaS1hpWnQ4bFAzMzkybFRURTE3YWZ4X3c5SGNsNmdwc2FpNjd1SmtacGFfd2h4a3B2WEpjRDVLbjJFcWVFSjFGbkJCYkY0NA?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 23:02:25 GMT",
+   "summary": "Departing UN chief Guterres blames big powers for war-ridden world &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-world",
+   "title": "US stocks jump with tech; US yields, dollar also rise",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 13:41:41 GMT",
-   "summary": "World stocks wobble as Santa rally hopes fade, dollar shines &nbsp;&nbsp; Reuters",
+   "published": "Wed, 16 Dec 2026 22:53:11 GMT",
+   "summary": "US stocks jump with tech; US yields, dollar also rise &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-world",
    "title": "G20 leaders diverge from Trump, US and China discuss trade",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 16:28:46 GMT",
+   "published": "Tue, 15 Dec 2026 07:03:00 GMT",
    "summary": "G20 leaders diverge from Trump, US and China discuss trade &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
@@ -270,8 +278,16 @@
    "source": "reuters-world",
    "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 04:16:46 GMT",
+   "published": "Tue, 15 Dec 2026 20:08:00 GMT",
    "summary": "US Border Patrol agent charged with murder in Alex Pretti killing &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-world",
+   "title": "Trump, Xi and Europeans differ over global AI rules",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Tue, 15 Dec 2026 16:34:00 GMT",
+   "summary": "Trump, Xi and Europeans differ over global AI rules &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -284,34 +300,18 @@
   },
   {
    "source": "reuters-world",
-   "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Tue, 15 Dec 2026 20:36:00 GMT",
-   "summary": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-world",
-   "title": "Trump, Xi and Europeans differ over global AI rules",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 03:05:47 GMT",
-   "summary": "Trump, Xi and Europeans differ over global AI rules &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-world",
-   "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Mon, 14 Dec 2026 06:34:00 GMT",
-   "summary": "Western leaders denounce Putin over Ukraine at Trump's G20 &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-world",
    "title": "G20 leaders chart different course from Trump on key issues",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhsNFNYdE1VVG8tdTZJTFBjM09DNXJXd1RLNWZlMW15LXlDMVQwTnRsS19WMm1Rdl9TT0JvSGpncGYtQlNCVWhKX3p2UDFGblpBdU5fVUJOUTJQaTdneEhPci1IdTZnR09IVjNxaFhRaEV4ZUJseXVzNVBsRkNSX3hSX3NuQk5pNlZIUGFEYmZtUDJiWEdZTU5Ha0p0aWtV?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Tue, 15 Dec 2026 23:17:25 GMT",
    "summary": "G20 leaders chart different course from Trump on key issues &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-world",
+   "title": "US Senate passes Chinese car ban through at least 2042",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 06:13:47 GMT",
+   "summary": "US Senate passes Chinese car ban through at least 2042 &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -324,10 +324,26 @@
   },
   {
    "source": "reuters-business",
-   "title": "US business activity slows sharply as factory output contracts, survey shows",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHA0RFFxYVV1TUNza0dmYmVsVHF1SHQyaTNPZnVaZ1Z0dnl2UUhPVzNFZkk5X3RFN1RxdFM1SEUtSjlEOW9JWGN1UUV2NF9ma2RhN3cxb2dhdjc1aUlPa0lGc0xsWHdyOGdmN0phQmZlY2pQNlVCakU5LXFaM1lXNXNodnJZZXdBOE1JOGg1eTRkTE1CbVhEWGFwX0NpZk1waVltanVrSDBEZFVrVFRwTFhmdlVMQ0k2?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 14:49:44 GMT",
-   "summary": "US business activity slows sharply as factory output contracts, survey shows &nbsp;&nbsp; Reuters",
+   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 22:11:43 GMT",
+   "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-business",
+   "title": "China's welfare crackdown risks squeezing the consumers it needs",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0pKby12MDJfN3V4SlZ6dHFXS1FoSmxna1d3c2tFN0FCRC1ZV1FLUEpZbF9fdzFwZzBKeWRrVHpRSlY0MS00RmxuQ2JXbnBzQzdKb25jTEx1aUw4RzZQN0ZsRDIyQndkLXdBd3k3T2o2dUR2T01MRzRaMlA0ekg1RFJOM3dVWWVIMlQzcVZwUDVSOE5LMmdESG03c296SlR3M3VJRnktM2gyNlVUcDd5WDBWXzY?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 00:08:18 GMT",
+   "summary": "China's welfare crackdown risks squeezing the consumers it needs &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-business",
+   "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0tTd1FzZWJ4TGFJbTI5WG1tZzlxVTlFRVRxNG93OGJsRkl1TGZDMWVWNWtFcWpjaFpmTHJraFUxUHFZdDJDVXJkeE9ROG55TzM3ek5vZ0d6SlVfbXE5aVB4c25zRkkwdzdoUHFiR3FEWjJiM0F5MHptU3FRUDloQVpiajZ1LXJaQ2hISTR1SFlkS2FUd1RrU3h6d2RhaDZIWUx2c2dWY0EyTzc3bngtTjhHY1NRQ1N5UHNpc0lubw?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 00:50:11 GMT",
+   "summary": "Japan, Australia drive Asia PE revival with surge in take-private deals &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -340,6 +356,14 @@
   },
   {
    "source": "reuters-business",
+   "title": "US, Colombia tie up trade deal easing tariffs on key exports",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmlCXzl4NjBUdWtvdWkzMUtKU0ppV29sanFzeE9LRzRwVlRyWWp1WEFDRTFGX1VESnBNOTBQVHRVREJIbnZPZ3VGQi1lRzdOOHR0OHd1VEZoNU1NcGdIeGt2SjllS0phd2ZDYkNTT0pwVDNzSXJmZ0hDR0NGeWNlQUtfbmpleHpRRHhvRG4tYThHZzRQTTBCN0RmRXRMTl9ma2VKNlNreXYzbWVwREhJdXNHQjhYQ3ZMNWZkN1ViWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 23:48:55 GMT",
+   "summary": "US, Colombia tie up trade deal easing tariffs on key exports &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-business",
    "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Tue, 15 Dec 2026 19:06:51 GMT",
@@ -348,18 +372,10 @@
   },
   {
    "source": "reuters-business",
-   "title": "Databricks' valuation soars to $236 billion as investors chase AI growth",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 18:10:17 GMT",
-   "summary": "Databricks' valuation soars to $236 billion as investors chase AI growth &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-business",
-   "title": "Samsung to increase chips investment in Texas to $133 billion",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 16:39:47 GMT",
-   "summary": "Samsung to increase chips investment in Texas to $133 billion &nbsp;&nbsp; Reuters",
+   "title": "US business activity slows sharply as factory output contracts, survey shows",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHA0RFFxYVV1TUNza0dmYmVsVHF1SHQyaTNPZnVaZ1Z0dnl2UUhPVzNFZkk5X3RFN1RxdFM1SEUtSjlEOW9JWGN1UUV2NF9ma2RhN3cxb2dhdjc1aUlPa0lGc0xsWHdyOGdmN0phQmZlY2pQNlVCakU5LXFaM1lXNXNodnJZZXdBOE1JOGg1eTRkTE1CbVhEWGFwX0NpZk1waVltanVrSDBEZFVrVFRwTFhmdlVMQ0k2?oc=5",
+   "published": "Wed, 16 Dec 2026 14:49:44 GMT",
+   "summary": "US business activity slows sharply as factory output contracts, survey shows &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -372,82 +388,50 @@
   },
   {
    "source": "reuters-business",
-   "title": "SpaceX reports small fire at Starbase test site in Texas, none injured",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnBtMzByLUtEeUl5eDZ1NURRUlgxeFdOdEJqUldSNDVZVDlkbEFUNkpneUE4aHU4bW1INHRkNnliZF96SFBsZW9IV01EY1BBbWVWeDY4bnN1M0wxaDJnalY0YkZqWVBFcFNBaWEtamd2dTVVU05QcTJuN042RGpoMjdlRFJXNkpFdzhQOHV3YjFoS1p3WjRGaXF5cXpCSzg1Z3JwNzRuR2NsTXhhRjBhUnYwUVpzQlQyRURzc0g1MA?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 03:16:33 GMT",
-   "summary": "SpaceX reports small fire at Starbase test site in Texas, none injured &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-business",
-   "title": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEtBMW5sNHhDTDh5dGE4SDU1N1lHZXRaLTJ0MzR5a2FVbjJ2OElwdWpyZ1JVTFhxNFBSaXA4Qmkxd3ZleDJNeGhDekxidXkxek52LU85dUpfVlhteHoyTTBMcjVkcEdPaDJqbkV4Qnh3UmxiUFVUUzNpQmkyd0hnTW0wTkM0VnNESUxNSXh4bUlfek9GTkVkRmFzUTAzWDd2NV80dE1TaDRmMVJ5a19pNHJoVWp4TUEzbDdpU3ZNMW9rUWFoNENFdVFn?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 14:35:49 GMT",
-   "summary": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-business",
-   "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Mon, 14 Dec 2026 00:39:00 GMT",
-   "summary": "Japan business mood hits 35-year high, cementing case for higher BOJ rates &nbsp;&nbsp; Reuters",
+   "title": "Databricks' valuation soars to $236 billion as investors chase AI growth",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 18:10:17 GMT",
+   "summary": "Databricks' valuation soars to $236 billion as investors chase AI growth &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-markets",
-   "title": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVG1hMGRFbHpFYTFvQndYZmlmMUNKZTZsancyaFhWNEM5QVN5elN1RlR5Vlk3MmNER05MdEFXN3NJOUNobWF1dDRyMHp4UW9xT2F4dmlzbVdLLWdyTDdvR0d1U1FjOHliQTV2aDRzd0pYZG9ieUZHdmc3akVfaHRSbks3Ulpma3ZhejRMejlQWWNtdGFsczdrNUJlS3loaWdMY2ZoQXpB?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 22:05:07 GMT",
-   "summary": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges &nbsp;&nbsp; Reuters",
+   "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 06:40:50 GMT",
+   "summary": "Gold rebounds from two-week low as markets assess Fed rate outlook &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-markets",
-   "title": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXVuVlNiMndYek12X291OFFXY2E4OXRXZVdsSUtHcFlZRDVYNExXUThzV3FuUS1xV09KS29kQmE1TFFCT254dGx2OWZuMnhvdlpzNHVMTXlaM0xSekdjWnIyZkdpa0E2TVdrSFZJOTFCa3B6Mmo2Q2hxYXduOGJXVUJLZjh2WEVUVHJfb3BlTVNPQ21RemNRbkVGM19PalV5VEhoRTM3M29oMER5Ylc3VUxWM2taSGFLV0tMVDJKdGxlNmM?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 18:20:38 GMT",
-   "summary": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia &nbsp;&nbsp; Reuters",
+   "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1V5V0VkaDF6LW9KQk1IZ2hfU0hsYVl0N3FCOXUtN0pxWVZYMzZjaFJsTzN5SDc0MHBHSHBaNWhIMm0zUVoxMDEyZUNmekVVR3Jld2xVUnR6ZzlEbWtyOHcxZ1h6dVFFQ1FTbGcwaUdLWnBOZHAxQ1ZSRjlPemh4eDdZSmNRX1NISl95OXZVVVM?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 05:56:26 GMT",
+   "summary": "Morning Bid: Four central banks, three growth scares, but few nervous doves &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-markets",
-   "title": "Riskiest US junk bonds signal mounting distress, fuel broader credit fears",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFlCMlhMclJPM0RBOVdMVGg3MjZOV056OVVGTUx3OWhTZU5qdUFaY3dHWXMxZ0lmUjMxZ013QV9SaXpHWk9tQWdicmdaeVVJNm9pUVFDaEtoVDNOMkQ1Mzk1UGUtVWZ3OHVvWkhCcGRwYTVCVk81dEZZVEtxOWkzQnNJd1R5clBNWmdCOUFhTERGbmdySW9RbWFwTElHZl9ScWNvWWxCQjdXWGRkRm5YUnZKdkR5Y0FGSGQ1V1RLMTUwU0JxRUJaUA?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 14:33:43 GMT",
-   "summary": "Riskiest US junk bonds signal mounting distress, fuel broader credit fears &nbsp;&nbsp; Reuters",
+   "title": "Asian stocks rally as AI trades roar back, central banks loom",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 07:07:57 GMT",
+   "summary": "Asian stocks rally as AI trades roar back, central banks loom &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-markets",
-   "title": "US stocks rally, powered by tech shares",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 00:14:49 GMT",
-   "summary": "US stocks rally, powered by tech shares &nbsp;&nbsp; Reuters",
+   "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "published": "Thu, 17 Dec 2026 05:41:47 GMT",
+   "summary": "Oil prices extend gains as Middle East tanker attacks fan supply concerns &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-markets",
-   "title": "COMMENTARY: Morning Bid: Nvidia halved",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHEteWpJTlJleWdrNHc0OWJLRnk4Mi12MU9lYkpFbUJSaXc4S1UtMU5hbFNPWHNuLTcwMjZjbzhKZHFsX1hvMGFWeEpYUE1UdmVocnV6VVZsaDVZMDdKcUhycFVwRW1DTXQ1RlhQUjZ4OGZnanpralI3UEIzQ1VSU1k5Z0d4ZTA5NkhRVFhJX2dHSjZCdXQ0?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 11:38:27 GMT",
-   "summary": "COMMENTARY: Morning Bid: Nvidia halved &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-markets",
-   "title": "Stellantis delays payments to suppliers, sources say",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2pGblJBdVFGekpsRUNBb1hudDRVRGZKdE5peEM5NEI1YzFrcjFDWkhjSTZUSEhCbmZkNkVoeGYyNE8yZUtQSDFDbE90R1JnWGJQU2dDM2wxMFpqQkc4MTMwUjdMdExIT0pVQXVEVGRKWThBUEo4VGVLWUxJdXNidzliM05EZWtXZjB2M2RMZGNOYjNtblFieXJUcDBsV29ZbHZVUDh4VTNCV21ZcmllMmxWcDBCdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 17:40:59 GMT",
-   "summary": "Stellantis delays payments to suppliers, sources say &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-markets",
-   "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEpMa0lhU3VINUZOVkFGb0gyRTYtN21wN1VURVJkOHVZVi1kV2FhZzdKRTZDdG9CRkg0NzFZVHJRc0c4UUI3LUg2clJ1OVVzYmw3Vmc1T3NHMVNFanl5RHZTSGxteEJGamJoRTRKZ2l0al9CZmtJTFZ1blpDNG5ZakdBdm13RFlkemRUUXRlZUUySnNqb2ZzUEJpRGJ1ellWMDM5LVp6SlZ5TC1vVHREbDJyWkZsTHJyR2ZVWm03RmQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 08:27:49 GMT",
-   "summary": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data &nbsp;&nbsp; Reuters",
+   "title": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 05:48:59 GMT",
+   "summary": "Dollar steady near 21-month peak ahead of ECB, BoE decisions &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -460,18 +444,74 @@
   },
   {
    "source": "reuters-markets",
-   "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 19:54:35 GMT",
-   "summary": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom &nbsp;&nbsp; Reuters",
+   "title": "Carney says Canada, US will have talks on a trade deal in coming days",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDZ3Z21sTW9QdlZiVXNaRGdSSFBlQjE0bmtMWXFJcWJMZm83Q1VZdmc0bTlaNDZVY1pzN05mSmwxbjBOYW5JS2lLM3lXNlk2bkVqckZlWXBOc2hSRDBEM1RzN1E2WmhuaWRwY2JUd1Jydm1MYlV0ZDJiNzI5bTlfdjFKWlpCU2o3VEpCbEJKamtpbVI3bE1iUk9ueEVGR2FiQVdBb1JkYUNwYlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 20:55:53 GMT",
+   "summary": "Carney says Canada, US will have talks on a trade deal in coming days &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-markets",
+   "title": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVG1hMGRFbHpFYTFvQndYZmlmMUNKZTZsancyaFhWNEM5QVN5elN1RlR5Vlk3MmNER05MdEFXN3NJOUNobWF1dDRyMHp4UW9xT2F4dmlzbVdLLWdyTDdvR0d1U1FjOHliQTV2aDRzd0pYZG9ieUZHdmc3akVfaHRSbks3Ulpma3ZhejRMejlQWWNtdGFsczdrNUJlS3loaWdMY2ZoQXpB?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 22:05:07 GMT",
+   "summary": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-markets",
+   "title": "US stocks rally, powered by tech shares",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 00:14:49 GMT",
+   "summary": "US stocks rally, powered by tech shares &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-markets",
+   "title": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXVuVlNiMndYek12X291OFFXY2E4OXRXZVdsSUtHcFlZRDVYNExXUThzV3FuUS1xV09KS29kQmE1TFFCT254dGx2OWZuMnhvdlpzNHVMTXlaM0xSekdjWnIyZkdpa0E2TVdrSFZJOTFCa3B6Mmo2Q2hxYXduOGJXVUJLZjh2WEVUVHJfb3BlTVNPQ21RemNRbkVGM19PalV5VEhoRTM3M29oMER5Ylc3VUxWM2taSGFLV0tMVDJKdGxlNmM?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 18:20:38 GMT",
+   "summary": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-tech",
+   "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 04:18:08 GMT",
+   "summary": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-tech",
+   "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 01:36:33 GMT",
+   "summary": "Trump says Amazon, Microsoft will be allowed to sign White House Accord &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-tech",
+   "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 07:32:28 GMT",
+   "summary": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-tech",
    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 22:28:54 GMT",
+   "published": "Thu, 17 Dec 2026 03:08:25 GMT",
    "summary": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-tech",
+   "title": "US Justice Department breached as part of AI-powered hacking wave",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 20:59:16 GMT",
+   "summary": "US Justice Department breached as part of AI-powered hacking wave &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -480,22 +520,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Wed, 16 Dec 2026 22:58:44 GMT",
    "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 22:11:43 GMT",
-   "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 16:33:51 GMT",
-   "summary": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -516,34 +540,10 @@
   },
   {
    "source": "reuters-tech",
-   "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 12:56:12 GMT",
-   "summary": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 08:25:14 GMT",
-   "summary": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "Meta launches teen safety controls for Instagram, Facebook in US",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaE16UnRGVzhFbjk0YnlFcFg2bTkxejRKNnVKZV8tZFpTaDNUN3pOUUE5UnBLUUtzR0ZGc29aSFM1WTJnUHJWQldTc040S0ZLTVBxRDQtYlUyTC1XWlNralM1VnRQT3Qya2F3WXkzQzVSbGNzc2FldFVMNk1fcXl0ZnJpODI0VEFuOGFXbk5ZODBqTGZtU3JZbXVNcDREMlNOZ1JF?oc=5",
-   "published": "Wed, 16 Dec 2026 13:43:06 GMT",
-   "summary": "Meta launches teen safety controls for Instagram, Facebook in US &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 22:01:41 GMT",
-   "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports &nbsp;&nbsp; Reuters",
+   "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 16:33:51 GMT",
+   "summary": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips &nbsp;&nbsp; Reuters",
    "full_text": ""
   }
  ]
