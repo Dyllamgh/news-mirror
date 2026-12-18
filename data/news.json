@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T01:16:48Z",
- "count": 66,
+ "generated_at": "2026-12-18T07:44:53Z",
+ "count": 64,
  "items": [
   {
    "source": "nyt-world",
@@ -14,7 +14,7 @@
    "source": "nyt-world",
    "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
    "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-   "published": "Thu, 17 Dec 2026 21:42:03 +0000",
+   "published": "Thu, 17 Dec 2026 21:42:04 +0000",
    "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -30,7 +30,7 @@
    "source": "nyt-world",
    "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-   "published": "Thu, 17 Dec 2026 15:03:19 +0000",
+   "published": "Thu, 17 Dec 2026 15:03:20 +0000",
    "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -84,6 +84,22 @@
   },
   {
    "source": "nyt-business",
+   "title": "Japan Declares Its Deflationary Days Over",
+   "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+   "published": "Fri, 18 Dec 2026 03:04:31 +0000",
+   "summary": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
+   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
+  },
+  {
+   "source": "nyt-business",
+   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+   "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+   "published": "Fri, 18 Dec 2026 03:32:43 +0000",
+   "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
+  },
+  {
+   "source": "nyt-business",
    "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
    "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
    "published": "Thu, 17 Dec 2026 21:25:22 +0000",
@@ -110,7 +126,7 @@
    "source": "nyt-business",
    "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
    "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
-   "published": "Thu, 17 Dec 2026 18:57:49 +0000",
+   "published": "Fri, 18 Dec 2026 02:41:20 +0000",
    "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
@@ -145,22 +161,6 @@
    "published": "Thu, 17 Dec 2026 19:22:20 +0000",
    "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
    "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
-  },
-  {
-   "source": "nyt-business",
-   "title": "European Central Bank Raises Rates for Third Time This Year",
-   "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-   "published": "Thu, 17 Dec 2026 19:06:37 +0000",
-   "summary": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
-   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
-  },
-  {
-   "source": "nyt-business",
-   "title": "Howard Lutnick in the Hot Seat",
-   "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
-   "published": "Thu, 17 Dec 2026 13:14:48 +0000",
-   "summary": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.",
-   "full_text": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html\n\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n\nMarkdown Content:"
   },
   {
    "source": "nyt-technology",
@@ -220,18 +220,18 @@
   },
   {
    "source": "reuters-world",
-   "title": "US set to ban Chinese cars despite fears it will backfire",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 23:59:00 GMT",
-   "summary": "US set to ban Chinese cars despite fears it will backfire &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-world",
    "title": "Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjBDX0JsN0w0aXZtbXlsSmcwTXQtSkpTbEZCd2lCYmJ5enQwT3BaSE5SeWRMVjIzWkxoTXJrUGF1SDdoQnJ3Q1lheXZ6MlZSQmJ1NGhDdFd3am1PcTRtSkNfLThkVXQydEhnaGZQUE83VXZ0SW1tZDlsaWhhSGFOc2VKbHFmTFY5VDNSMGswdWNJMkdfNF9taG9BM0xNWUhoU2JXbmNQempjZw?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 22:07:29 GMT",
    "summary": "Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-world",
+   "title": "US set to ban Chinese cars despite fears it will backfire",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 23:59:00 GMT",
+   "summary": "US set to ban Chinese cars despite fears it will backfire &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -244,26 +244,18 @@
   },
   {
    "source": "reuters-world",
-   "title": "G20 leaders diverge from Trump, US and China discuss trade",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Tue, 15 Dec 2026 07:03:00 GMT",
-   "summary": "G20 leaders diverge from Trump, US and China discuss trade &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-world",
-   "title": "Departing UN chief Guterres blames big powers for war-ridden world",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczNIOS0xaEJNVWJDS1dYemdxV0FlQjU1clM0NU9hcjVFNXdCelpmdm5iRVUtTkgxOXVvWkFXVmY0VWtsaXlfYWZZNDNpTGNjVXVNR05vVEdkX3R1N3g5R0gxdnl1X1JnU0JaS1hpWnQ4bFAzMzkybFRURTE3YWZ4X3c5SGNsNmdwc2FpNjd1SmtacGFfd2h4a3B2WEpjRDVLbjJFcWVFSjFGbkJCYkY0NA?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Wed, 16 Dec 2026 23:02:25 GMT",
-   "summary": "Departing UN chief Guterres blames big powers for war-ridden world &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-world",
    "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 04:45:36 GMT",
    "summary": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-world",
+   "title": "G20 leaders diverge from Trump, US and China discuss trade",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Tue, 15 Dec 2026 07:03:00 GMT",
+   "summary": "G20 leaders diverge from Trump, US and China discuss trade &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -284,34 +276,26 @@
   },
   {
    "source": "reuters-world",
-   "title": "Bessent says dollar will still be world's reserve currency in 25 years",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE03NHJJdHVUNGsyR0stRWlhazc5QjF5TFBwVGxmaTRfQ1p3N2xzSUhnLWhmQ25jd29mZmVNLVFUb2oyYjRkN0Joa21vMnptZUlkd0RMQ3F6UkhIZ0ZfZDRDTU5fdUFXSk1NRmMxYjlwU2MwRW5mVWQ4aVV0aEV1X25jM3REcjVFbmRLNld1S2plb0dSQlRZMHhKczBRel9iTXdsZnRlajM0RnVlSFlKZkgwRHA?oc=5",
-   "published": "Wed, 16 Dec 2026 20:40:42 GMT",
-   "summary": "Bessent says dollar will still be world's reserve currency in 25 years &nbsp;&nbsp; Reuters",
+   "title": "Fabricated Glencore emails were not act of fraud, iron ore executive says",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMG1YOE5MVkJsRWdfQ19GS1gtRnB4aFpoNzB3REJpR2ZIQXhiay00bDA4aUw2b2R1cUFSVXRKOEVULVNqMnRZYl9lSnVYRkJWb1JpZzJmV2g2ZXZ1NE9SUWg4VU90OEdQUFMtSzJ3d2IxOVdnRTRXcDhwcVFncnppXzF2S3QwbWktOHQwU1BtLVFRUjVyYmkzOFpNZTM1YnNsTXcyRFgwek1HVUhULWFuZXAzYmVoOHI1NXdsbzZlQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 23:36:00 GMT",
+   "summary": "Fabricated Glencore emails were not act of fraud, iron ore executive says &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
-   "source": "reuters-business",
-   "title": "Jeffrey Epstein's ties to politicians, business titans and other figures",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVF2T3U1MnlwX184ckRsa2Ezc3BIZjFNVkVZMERUdFFhRm8wdDZSSGZCOU5OMThlNkszYUkxWElfM1dZNjBadmhJXzhNQl9YbGc0clJYV0ZpX2tUR0ZYenZVMDJpb0oxM2doZTdlazB6RTNXUHpZbVh2eVpuTWpzTlpfSUJKdmJlb25tc2lGMi1BUUExSmwtZXNhSXdlR1VDMGQ3Q0dEN3ZlWFV1dGozb00zUGNGOW8?oc=5",
-   "published": "Thu, 17 Dec 2026 17:48:37 GMT",
-   "summary": "Jeffrey Epstein's ties to politicians, business titans and other figures &nbsp;&nbsp; Reuters",
+   "source": "reuters-world",
+   "title": "PODCAST: World’s China drug habit risks painful withdrawal",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGZPMW1KekZkQ2dHWXVyUHM2WWpvRTNEYXVFQUxEbjVJQmtncXN6ZE1CWk5rLTJ6cXdQWGgwOXg0UE1jbnVqUWlMR0MzMHlLclJjZ2poUjBGNTZpcVhqZWRuYTdNWXFORG9VVkRuNFg4RkYtNWE5al9uNzZpUDZNNWRrNFhZZWhad1Y3SmNqMU1RSFhqMnhHODV5S1oxck5TWlBHTGpR?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 05:21:05 GMT",
+   "summary": "PODCAST: World’s China drug habit risks painful withdrawal &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
    "source": "reuters-business",
    "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 20:05:43 GMT",
    "summary": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-business",
-   "title": "IKEA to roll out more than 200 city-centre stores in two years",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHdCTUFkTmRJZG10YURyUnl3U3NScDItcEgwdnBpMm1qVTdPalJiWGE5dWxNcF9qbDNXWHlwVkF1NndpY2s5czdFajdiWUVlWU52RXRrNlcxVjRva0Z1d3B1cWdvZTRTTTNxOG5uSnFHUzRhdUhqaXdHT3RaZHM1YXE0anpGUE9KM2dkdE1VbFNsZlhuTHdwWFRNQjFhd3MxU2JlNkRqaXU0V0NBZlVDSlNrVndjVWRT?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 12:18:46 GMT",
-   "summary": "IKEA to roll out more than 200 city-centre stores in two years &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -332,6 +316,14 @@
   },
   {
    "source": "reuters-business",
+   "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 19:22:07 GMT",
+   "summary": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-business",
    "title": "Accenture forecasts quarterly revenue below estimates citing volatility",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcS12SVlmZmVXdTFxZ1NHc0pFVXh5NUhkUnRCU2R5ZnR5RF9IUG1BVU50aElTNWRzdDRjRm9CSklZdFkzZVhURXBjc2hSSTJNSFpieVJ4cVBkMHc3VHBnUzNWT3dIbS1yTnJMVnFtUmliTzJ0cTcyQXh3WnJvTkdGVHY4Ni11M1NFQWpJbm1BNmVzeWpTQ2VSSEFlckFuLWIxQkwtM0VTcTg1Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 17:24:48 GMT",
@@ -340,10 +332,34 @@
   },
   {
    "source": "reuters-business",
-   "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 19:22:07 GMT",
-   "summary": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows &nbsp;&nbsp; Reuters",
+   "title": "LyondellBasell says fire at Texas Channelview chemicals complex extinguished",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0dCWi02VVc0N1VQV1Zwb2dlU093WUVmVnVFOTRKZlpuRGdwZzA4YWZXYS1EOFJpaV84cElXTjdVbnpnaF9wODF3bWtXcVpObDBYTmF4YXRiWlBVR1ZSWVhac25UUEI4SVNDVC15ZXZqa3RGMzI0Sm5qOHRZSDdCLUpjem1jZEgwX3NqSXZEREdJVnp1ejFSZ0Y0ZVpfLWgxVjZ1X19rTDZrTi1NS3NnSUM5bjFHbDd2ODN4Q01n?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Wed, 16 Dec 2026 23:30:04 GMT",
+   "summary": "LyondellBasell says fire at Texas Channelview chemicals complex extinguished &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-business",
+   "title": "Jeffrey Epstein's ties to politicians, business titans and other figures",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVF2T3U1MnlwX184ckRsa2Ezc3BIZjFNVkVZMERUdFFhRm8wdDZSSGZCOU5OMThlNkszYUkxWElfM1dZNjBadmhJXzhNQl9YbGc0clJYV0ZpX2tUR0ZYenZVMDJpb0oxM2doZTdlazB6RTNXUHpZbVh2eVpuTWpzTlpfSUJKdmJlb25tc2lGMi1BUUExSmwtZXNhSXdlR1VDMGQ3Q0dEN3ZlWFV1dGozb00zUGNGOW8?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 17:48:37 GMT",
+   "summary": "Jeffrey Epstein's ties to politicians, business titans and other figures &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-business",
+   "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU5GV00tb3REUzhxeE1DUW9RMEtHRUpJdUdXYUxzX1Q0LUVBM1Awc3prZ3JCVWstSktBNFF6dXJBa2VVeHFDUkFtVGxrYjloeUUtUkdiSWplbmpWb0hMa3NnNVlaa0ppTUZFUDRsaWZyOUQ0cS1EbTdxQS04TDU0SDVlZXhOMG9yTEZneDYzRkdDUXhGa25NR2xHQlpkOGJjQTRkQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 04:07:04 GMT",
+   "summary": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-business",
+   "title": "South Korea approves $7.6 billion for US investment project in Texas",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHQtaXh2LXlZOUxRNUxRUHhaUjVpTjU4a1loWGU3dFZ3R1JOR3JCRHlUMExEM0hCRFR2VDQxeFZUYTFMVUt6Z28zcDRISkI4RjFLcGRJcmFWSTJBSVdPQWQtS0N4dmE3MjF5NXdycWdZMHpTaWl0eHE0bzdZQ1V2U0ROcFZBamZkenJZX2IyZ3Izd1F2cE1pSTVYeTBwWlFKdmRMOUYtdFZDOTdTbk9RRw?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 02:40:12 GMT",
+   "summary": "South Korea approves $7.6 billion for US investment project in Texas &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -355,19 +371,27 @@
    "full_text": ""
   },
   {
-   "source": "reuters-business",
-   "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Tue, 15 Dec 2026 19:06:51 GMT",
-   "summary": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers &nbsp;&nbsp; Reuters",
+   "source": "reuters-markets",
+   "title": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 06:58:29 GMT",
+   "summary": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023 &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
-   "source": "reuters-business",
-   "title": "Amazon Pay's India CEO resigns",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSTdSSWVqZWpSRzhHYU9fTnB6dkFoa3dHTGVsV3ZsRE5zNFJyUTlJNnlpTUhxa1M5Y005R0hjeVBzanl3b1VEVGUybm5RaktUWXBDVFpKX0tibHlYMk5LODJKNFZYRFByQ1NGMk5hb3RNZnJraU51SVMwazZENUU?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 08:48:30 GMT",
-   "summary": "Amazon Pay's India CEO resigns &nbsp;&nbsp; Reuters",
+   "source": "reuters-markets",
+   "title": "Gold set for second weekly fall as Fed rate concerns loom",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 06:43:07 GMT",
+   "summary": "Gold set for second weekly fall as Fed rate concerns loom &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-markets",
+   "title": "BOJ raises interest rates to 31-year high",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 03:03:58 GMT",
+   "summary": "BOJ raises interest rates to 31-year high &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -376,6 +400,14 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 17:05:26 GMT",
    "summary": "US bank stocks endure worst rout in decades as pitfalls multiply &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-markets",
+   "title": "Investors react to BOJ's decision to raise rates",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak5ubGEyMlZsTnJnN3NxMlh2ZmNhM0tOemlTM21DSWRhRnBQOTRqLTl4cU1YcGk5aFZuV2R1YW85a0lyS2ItZ1hFaF9vdXNabFBIRDZzSzNDZWEyRTMzMWZ6REljSHY2dUF3ZnFUdUx6dWJuRHFHMlc2bFlzcDlVLVNCenFFclMzbWxKNlp3YUpTMm5laHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 06:48:29 GMT",
+   "summary": "Investors react to BOJ's decision to raise rates &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -390,8 +422,24 @@
    "source": "reuters-markets",
    "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 21:44:20 GMT",
+   "published": "Fri, 18 Dec 2026 00:17:31 GMT",
    "summary": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-markets",
+   "title": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 04:43:14 GMT",
+   "summary": "Asian stocks rise after US tech rally, yen steady as BOJ hikes &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-markets",
+   "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 01:33:00 GMT",
+   "summary": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -403,51 +451,11 @@
    "full_text": ""
   },
   {
-   "source": "reuters-markets",
-   "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 22:29:27 GMT",
-   "summary": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-markets",
-   "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 22:16:06 GMT",
-   "summary": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-markets",
-   "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 20:01:35 GMT",
-   "summary": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-markets",
-   "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1V5V0VkaDF6LW9KQk1IZ2hfU0hsYVl0N3FCOXUtN0pxWVZYMzZjaFJsTzN5SDc0MHBHSHBaNWhIMm0zUVoxMDEyZUNmekVVR3Jld2xVUnR6ZzlEbWtyOHcxZ1h6dVFFQ1FTbGcwaUdLWnBOZHAxQ1ZSRjlPemh4eDdZSmNRX1NISl95OXZVVVM?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 05:56:26 GMT",
-   "summary": "Morning Bid: Four central banks, three growth scares, but few nervous doves &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-markets",
-   "title": "Dollar retreats, pound falls after BoE meeting",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 15:38:17 GMT",
-   "summary": "Dollar retreats, pound falls after BoE meeting &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-markets",
-   "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 10:22:58 GMT",
-   "summary": "Indian shares end flat as higher crude, Fed rate hike worries weigh &nbsp;&nbsp; Reuters",
+   "source": "reuters-tech",
+   "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Fri, 18 Dec 2026 06:14:56 GMT",
+   "summary": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -456,6 +464,14 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 23:39:05 GMT",
    "summary": "Micron flags pressure on chip demand from export controls, China weakness &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-tech",
+   "title": "Lutnick says chip-tracking requirement in the works",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDRWbzlVUUcwaU5vcUNYZUFqQUwyampnZ2VCckxpLUNxOFlMem5odVVyVjJSQ3dlWXJBSnUtbEtBTmxLeDZLcFgtZDBRLXlSNVVXakNVdEx1aF9xWGdPemxoWEZrbTZqbjR0U1I5UXRRdXpoeVNiUi1JTEhFM2tJVEhyeXFNWXE3Wi1Db0t2MA?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 21:28:57 GMT",
+   "summary": "Lutnick says chip-tracking requirement in the works &nbsp;&nbsp; Reuters",
    "full_text": ""
   },
   {
@@ -476,6 +492,14 @@
   },
   {
    "source": "reuters-tech",
+   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "published": "Thu, 17 Dec 2026 22:14:09 GMT",
+   "summary": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide &nbsp;&nbsp; Reuters",
+   "full_text": ""
+  },
+  {
+   "source": "reuters-tech",
    "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 17:15:24 GMT",
@@ -488,46 +512,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5&hl=en-US&gl=US&ceid=US:en",
    "published": "Thu, 17 Dec 2026 19:33:33 GMT",
    "summary": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 19:21:43 GMT",
-   "summary": "TikTok fined record $2 billion by EU over harmful addictive designs &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 23:36:09 GMT",
-   "summary": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 20:05:43 GMT",
-   "summary": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 18:19:36 GMT",
-   "summary": "SpaceX says Musk can gift shares to children after lock-up waiver &nbsp;&nbsp; Reuters",
-   "full_text": ""
-  },
-  {
-   "source": "reuters-tech",
-   "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5&hl=en-US&gl=US&ceid=US:en",
-   "published": "Thu, 17 Dec 2026 04:18:08 GMT",
-   "summary": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports &nbsp;&nbsp; Reuters",
    "full_text": ""
   }
  ]
