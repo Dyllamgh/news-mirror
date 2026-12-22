@@ -13,13 +13,13 @@
   "token_len": 224
  },
  "nyt_via_jina": {
-  "status": 403,
-  "size": 629,
-  "sample": "{\"data\":null,\"code\":403,\"name\":\"AbuseAlleviationError\",\"status\":40305,\"message\":\"Anonymous access to domain www.nytimes.com blocked until Mon Dec 21 2"
+  "status": 200,
+  "size": 378,
+  "sample": "Title: nytimes.com\n\nURL Source: https://www.nytimes.com/2026/08/02/world/middleeast/trump-iran-cancels-attack-deal.html\n\nWarning: Target URL returned "
  },
  "reuters_via_jina": {
   "status": 403,
-  "size": 675,
+  "size": 681,
   "sample": "{\"data\":null,\"code\":403,\"name\":\"AbuseAlleviationError\",\"status\":40305,\"message\":\"Anonymous access to domain www.reuters.com blocked until Mon Dec 21 2"
  },
  "nyt_svc_api": {
