@@ -13,14 +13,14 @@
   "token_len": 224
  },
  "nyt_via_jina": {
-  "status": 403,
-  "size": 669,
-  "sample": "{\"data\":null,\"code\":403,\"name\":\"AbuseAlleviationError\",\"status\":40305,\"message\":\"Anonymous access to domain www.nytimes.com blocked until Wed Dec 23 2"
+  "status": 200,
+  "size": 39330,
+  "sample": "Title: Trump Says He Canceled Strikes on Iran, Claiming Progress on Outlines of a Deal\n\nURL Source: https://www.nytimes.com/2026/08/02/world/middleeas"
  },
  "reuters_via_jina": {
   "status": 403,
-  "size": 769,
-  "sample": "{\"data\":null,\"code\":403,\"name\":\"AbuseAlleviationError\",\"status\":40305,\"message\":\"Anonymous access to domain www.reuters.com blocked until Wed Dec 23 2"
+  "size": 735,
+  "sample": "{\"data\":null,\"code\":403,\"name\":\"AbuseAlleviationError\",\"status\":40305,\"message\":\"Anonymous access to domain www.reuters.com blocked until Thu Dec 24 2"
  },
  "nyt_svc_api": {
   "status": 404,
